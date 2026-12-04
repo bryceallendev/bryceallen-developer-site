@@ -212,6 +212,45 @@
             <span class="case-study-role">My role: Programmer / Analyst</span>
           </div>
         </section>
+        <section id="rave-case-study" class="case-study-panel mt-4" aria-labelledby="rave-title">
+          <div class="case-study-heading">
+            <div>
+              <p class="section-eyebrow mb-2">Featured case study · Messiah University</p>
+              <h3 id="rave-title" class="subsection-title mb-2">Modernizing the RAVE Emergency Alert Integration</h3>
+              <p class="case-study-summary">Evolving a Python and Oracle integration to support automatic enrollment, populate institutional contact information, and accommodate employee data across Ellucian Banner and Oracle HCM.</p>
+            </div>
+            <div class="case-study-label"><i class="bi bi-shield-check"></i> ENTERPRISE INTEGRATION</div>
+          </div>
+          <div class="row g-4 mt-2">
+            <div class="col-lg-5">
+              <h4 class="case-study-subhead"><i class="bi bi-exclamation-circle"></i> The challenge</h4>
+              <p>The original integration created RAVE user accounts so individuals could later opt in and provide their own contact details. As the university moved toward automatic enrollment, the workflow needed to populate institutional email addresses and appropriate phone numbers. Employee information now came from both Banner and the newly implemented Oracle Fusion Cloud HCM module, while student data remained in Banner pending a future Oracle Student Management implementation.</p>
+            </div>
+            <div class="col-lg-7">
+              <h4 class="case-study-subhead"><i class="bi bi-diagram-3"></i> The integration workflow</h4>
+              <ol class="workflow-steps">
+                <li><strong>Schedule the process</strong><span>A cron job invokes a shell script on the university's job submission server, which runs the Python integration.</span></li>
+                <li><strong>Extract institutional records</strong><span>Python connects to the Oracle database environment and queries a view containing relevant student, faculty, and staff information.</span></li>
+                <li><strong>Transform the data</strong><span>The extracted records are formatted into a CSV compatible with RAVE's import requirements, including institutional email addresses and contact information.</span></li>
+                <li><strong>Select employee phone numbers</strong><span>The integration checks for an Oracle HCM self-owned cell phone number first. If one is unavailable, it falls back to the employee's Ellucian Banner cell phone type.</span></li>
+                <li><strong>Import into RAVE</strong><span>The completed CSV is submitted directly to the RAVE importer to create or update user profiles with the selected contact information.</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="case-study-outcomes mt-3">
+            <h4 class="case-study-subhead"><i class="bi bi-check2-circle"></i> Results and next steps</h4>
+            <div class="row g-3">
+              <div class="col-md-4"><p><strong>Automatic enrollment support</strong><span>RAVE profiles are populated with institutional email addresses and phone numbers, reducing the need for newly provisioned users to enter those details themselves.</span></p></div>
+              <div class="col-md-4"><p><strong>More deliberate contact selection</strong><span>Phone-type validation distinguishes cellular numbers, prioritizing HCM self-owned cell numbers and retaining Banner cell numbers as a fallback.</span></p></div>
+              <div class="col-md-4"><p><strong>Migration readiness</strong><span>The integration accommodates HCM employee records while preserving Banner compatibility; student extraction is positioned for a future transition to Oracle Student Management.</span></p></div>
+            </div>
+            <p class="mt-3 mb-0">Individuals retain the ability to remove their information directly through RAVE.</p>
+          </div>
+          <div class="case-study-footer">
+            <div class="d-flex flex-wrap gap-2"><span class="tech-tag">Python</span><span class="tech-tag">Oracle Database</span><span class="tech-tag">Ellucian Banner</span><span class="tech-tag">Oracle Fusion Cloud HCM</span><span class="tech-tag">Linux</span><span class="tech-tag">Shell Scripting</span><span class="tech-tag">cron</span><span class="tech-tag">CSV</span><span class="tech-tag">RAVE Text Alert</span></div>
+            <span class="case-study-role">My role: Programmer / Analyst</span>
+          </div>
+        </section>
         <div class="skills-strip mt-5">
           <div class="skills-label">Technologies &amp; tools</div>
           <div class="d-flex flex-wrap gap-2"><span class="skill-chip">Python</span><span class="skill-chip">SQL / PL/SQL</span><span class="skill-chip">JavaScript</span><span class="skill-chip">PHP</span><span class="skill-chip">Shell / Bash</span><span class="skill-chip">Groovy</span><span class="skill-chip">Java</span><span class="skill-chip">C / C++</span><span class="skill-chip">HTML / CSS</span><span class="skill-chip">Django</span><span class="skill-chip">Node.js</span><span class="skill-chip">jQuery</span><span class="skill-chip">Bootstrap</span><span class="skill-chip">Bulma</span><span class="skill-chip">Oracle APEX</span><span class="skill-chip">Oracle Fusion Cloud</span><span class="skill-chip">Ellucian Banner</span><span class="skill-chip">MySQL</span><span class="skill-chip">Git / GitHub</span><span class="skill-chip">Bitbucket</span></div>
