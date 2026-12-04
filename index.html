@@ -170,6 +170,48 @@
             </article>
           </div>
         </div>
+        <section id="handshake-case-study" class="case-study-panel mt-5" aria-labelledby="handshake-title">
+          <div class="case-study-heading">
+            <div>
+              <p class="section-eyebrow mb-2">Featured case study · Messiah University</p>
+              <h3 id="handshake-title" class="subsection-title mb-2">Automating the Handshake Student Data Integration</h3>
+              <p class="case-study-summary">A Python and AWS workflow that replaced a recurring manual CSV export-and-upload process with scheduled student-data synchronization.</p>
+            </div>
+            <div class="case-study-label"><i class="bi bi-arrow-repeat"></i> DATA INTEGRATION</div>
+          </div>
+          <div class="row g-3 case-study-metrics">
+            <div class="col-6 col-lg-4"><div class="case-metric"><strong>~3,200</strong><span>student records per execution</span></div></div>
+            <div class="col-6 col-lg-4"><div class="case-metric"><strong>Every 6 hours</strong><span>automated schedule, starting at 6:00 a.m.</span></div></div>
+            <div class="col-12 col-lg-4"><div class="case-metric"><strong>4× daily</strong><span>synchronization opportunities without manual initiation</span></div></div>
+          </div>
+          <div class="row g-4 mt-1">
+            <div class="col-lg-5">
+              <h4 class="case-study-subhead"><i class="bi bi-exclamation-circle"></i> The challenge</h4>
+              <p>Career Center student records previously depended on ITS staff extracting information from Oracle, formatting a Handshake-compatible CSV, and manually uploading it. Each run took approximately 10 minutes of staff time, and refreshes depended on staff remembering to perform the work and responding to update requests.</p>
+            </div>
+            <div class="col-lg-7">
+              <h4 class="case-study-subhead"><i class="bi bi-diagram-3"></i> The automated workflow</h4>
+              <ol class="workflow-steps">
+                <li><strong>Extract &amp; format</strong><span>Student information is extracted from the university's Oracle database environment and prepared as a Handshake-compatible CSV.</span></li>
+                <li><strong>Transfer to AWS</strong><span>A Python script retrieves the generated file and uploads it to the Amazon S3 bucket Handshake receives.</span></li>
+                <li><strong>Run on schedule</strong><span>A cron job on the university's Linux job submission server executes the script every six hours, beginning at 6:00 a.m.</span></li>
+                <li><strong>Monitor operations</strong><span>Local execution logs record script activity, while Handshake email notifications alert IT personnel to student-data processing problems.</span></li>
+              </ol>
+            </div>
+          </div>
+          <div class="case-study-outcomes mt-3">
+            <h4 class="case-study-subhead"><i class="bi bi-check2-circle"></i> Results</h4>
+            <div class="row g-3">
+              <div class="col-md-4"><p><strong>Less repetitive work</strong><span>Eliminated recurring manual extraction, CSV preparation, and upload by ITS staff.</span></p></div>
+              <div class="col-md-4"><p><strong>Fresher student data</strong><span>Four daily synchronization opportunities improve the regularity of updates.</span></p></div>
+              <div class="col-md-4"><p><strong>Clearer operations</strong><span>Execution logs and Handshake notifications provide visibility into activity and processing issues.</span></p></div>
+            </div>
+          </div>
+          <div class="case-study-footer">
+            <div class="d-flex flex-wrap gap-2"><span class="tech-tag">Python</span><span class="tech-tag">Oracle Database</span><span class="tech-tag">Amazon S3</span><span class="tech-tag">Linux</span><span class="tech-tag">cron</span><span class="tech-tag">ETL</span></div>
+            <span class="case-study-role">My role: Programmer / Analyst</span>
+          </div>
+        </section>
         <div class="skills-strip mt-5">
           <div class="skills-label">Technologies &amp; tools</div>
           <div class="d-flex flex-wrap gap-2"><span class="skill-chip">Python</span><span class="skill-chip">SQL / PL/SQL</span><span class="skill-chip">JavaScript</span><span class="skill-chip">PHP</span><span class="skill-chip">Shell / Bash</span><span class="skill-chip">Groovy</span><span class="skill-chip">Java</span><span class="skill-chip">C / C++</span><span class="skill-chip">HTML / CSS</span><span class="skill-chip">Django</span><span class="skill-chip">Node.js</span><span class="skill-chip">jQuery</span><span class="skill-chip">Bootstrap</span><span class="skill-chip">Bulma</span><span class="skill-chip">Oracle APEX</span><span class="skill-chip">Oracle Fusion Cloud</span><span class="skill-chip">Ellucian Banner</span><span class="skill-chip">MySQL</span><span class="skill-chip">Git / GitHub</span><span class="skill-chip">Bitbucket</span></div>
